@@ -5,4 +5,4 @@
 If you use this repository, please cite it as follows:
 
 ### APA
-Rosell, Joshua P. (2026). *Time Series Analysis and Forecasting of the Philippine Stock Exchange Index Using AR, ARIMA, and SARIMA Models*. GitHub Repository. https://github.com/joshuarosell/psei-time-series
+Rosell, J.P. (2026). *Time Series Analysis and Forecasting of the Philippine Stock Exchange Index Using AR, ARIMA, and SARIMA Models*. GitHub Repository. https://github.com/joshuarosell/psei-time-series
